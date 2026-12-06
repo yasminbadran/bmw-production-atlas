@@ -1,0 +1,9 @@
+BMW GROUP PRODUCTION ATLAS | GLASS LITE
+Separate portfolio variant by Yasmin Badran. The V6 submission is unchanged.
+
+1. Extract the entire ZIP into a new folder.
+2. Stop an older local version with Ctrl+C if it is using port 8000.
+3. Double-click START_WINDOWS.cmd (Python 3.10+). Keep the window open.
+4. Open http://127.0.0.1:8000 and try Plant comparisons, Vehicles, or the model search.
+
+The first run may download Python dependencies. No paid template is required.
