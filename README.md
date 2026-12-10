@@ -20,7 +20,6 @@ Academic project for **DSAI 203 — Data Integration and Visualization**, Fall 2
 - [Project structure](#project-structure)
 - [Documentation](#documentation)
 - [Limitations](#limitations)
-- [Author](#author)
 
 ## Features
 
