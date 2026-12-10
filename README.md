@@ -1,26 +1,35 @@
-# BMW Group Production Atlas 
+# BMW Group Production Atlas | DSAI 203
 
-An interactive dashboard for exploring vehicle production, customer deliveries, and automotive markets. Academic project by Yasmin Badran. Not affiliated with BMW Group.
+An interactive dashboard for a production planner who needs to compare factory output, see how it changes over time, and find where specific models are made.
 
-[Open the live dashboard](https://yasminbadran.pythonanywhere.com/)
+Academic project by **Yasmin Badran** for Data Integration and Visualization at Zewail City. Not affiliated with BMW Group.
 
-## Dashboard sections
+[Open the live dashboard](https://yasminbadran.pythonanywhere.com/) · [Explore the data sources](https://yasminbadran.pythonanywhere.com/#sources)
 
-- **Overview:** Country-level factory output, worldwide delivery history, and a 2024–2025 comparison of all-electric and plug-in hybrid deliveries.
-- **Plant comparisons:** Filter selected factories by plant and year, compare annual output, and inspect the underlying production figures.
-- **Vehicles:** Compare worldwide production and deliveries by brand, then explore U.S. BMW model-series sales and selected 0–60 mph figures. The U.S. filters are in the expandable ranking section.
-- **Global Markets:** Explore national new-vehicle market totals on an interactive globe and compare BMW Group deliveries across selected regions and countries.
-- **Model finder:** Search the published 2025 factory programmes. Listings show which plants cover a model, not how many units they produced.
-- **Data sources:** Find source links, definitions, and downloadable data and code.
+## Try it
+
+Open **Plant Comparisons**, select Spartanburg and Regensburg, and compare their annual output from 2022 to 2025. Then open the data table to see the exact figures behind the charts.
+
+## What the dashboard answers
+
+| Section | Question |
+| --- | --- |
+| Overview | Which countries account for the output of the tracked plants, and how have BMW Group deliveries changed? |
+| Plant Comparisons | Which of the 10 tracked plants produced the most, and how did individual plants change year over year? |
+| Vehicles | How do production and deliveries compare across BMW Group brands? Which BMW model series sold most in the U.S.? |
+| Global Markets | How large are selected national markets, and where did BMW Group deliveries grow or decline? |
+| Model Finder | Which plants were listed for a particular model in BMW's 2025 production programmes? |
+
+## How it works
+
+**Published data → CSV files → SQLite → Flask → amCharts 5**
+
+The factory dataset covers **10 plants in 6 countries from 2022 to 2025**. It is a selected set of plants, not all BMW Group production. Factory output, customer deliveries, sales and registrations are shown as separate measures. The Model Finder shows where models are listed, not how many units of each model were built.
 
 ## Run locally
 
-1. Download or clone this repository. If you downloaded a ZIP, extract it first.
-2. On Windows, run `START_WINDOWS.cmd`. The first run requires Python 3.10+ and an internet connection to install dependencies.
-3. Open http://127.0.0.1:8000 and keep the command window open. See [`how_to_run.doc`](how_to_run.doc) for manual setup.
+Use the **complete project folder**. This GitHub copy does not yet include all the folders needed to run or test the app.
 
-## Data and tests
-
-Built with Flask, SQLite, and amCharts 5. Source tables and calculation notes are listed in [`data/SOURCES.md`](data/SOURCES.md). Factory output, customer deliveries, sales, and registrations are separate measures.
-
-Run `python -m unittest discover -s tests -v` to test the application after installing its dependencies.
+1. Extract the full project archive. On Windows, run `START_WINDOWS.cmd` with Python 3.10 or newer installed. The first run needs internet access to install dependencies.
+2. Open [http://127.0.0.1:8000](http://127.0.0.1:8000) and leave the command window open.
+3. For manual setup, see [how_to_run.doc](how_to_run.doc). To run the tests from the full project folder after installing dependencies, use `python -m unittest discover -s tests -v`.
