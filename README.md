@@ -194,6 +194,3 @@ The application exposes a health endpoint at [/healthz](https://yasminbadran.pyt
 
 The factory dataset represents selected plants, not all BMW Group production. Production, deliveries, sales and registrations are separate measures. Model programme listings identify factories associated with a model, not the quantity of each model produced.
 
-## Author
-
-**Yasmin Badran** — DSAI 203, Fall 2026, Zewail City.
